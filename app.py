@@ -53,7 +53,12 @@ WEATHER_CODES = {
 }
 
 # Page setup (must be the first Streamlit command)
-st.set_page_config(page_title="Patrick's Weather Station", page_icon="⛅", layout="centered")
+# Search engines show this title in their results
+st.set_page_config(
+    page_title="Patrick's Weather Station: Free 7-Day Weather Forecast",
+    page_icon="⛅",
+    layout="centered",
+)
 
 # Design: colors, spacing and rounded corners
 st.markdown(
@@ -67,6 +72,7 @@ st.markdown(
     .block-container { max-width: 640px; padding-top: 5rem; }
 
     .stApp h1 { color: #ffffff; text-align: center; font-weight: 700; }
+    .stApp h2 { color: #dcebf9; text-align: center; font-size: 1.3rem; font-weight: 600; padding: 0 0 0.5rem; }
     .welcome { color: #c5d9ed; text-align: center; font-size: 1.1rem; margin-bottom: 1.5rem; }
 
     [data-testid="stForm"] {
@@ -184,6 +190,8 @@ st.markdown(
 
 # Title and welcome message
 st.title("⛅ Patrick's Weather Station", anchor=False)
+# Search engines often use the text near the top of the page as the description
+st.header("Current weather and a free 7-day forecast for any city", anchor=False)
 st.markdown(
     '<p class="welcome">Welcome! Enter a city below to get started.</p>',
     unsafe_allow_html=True,

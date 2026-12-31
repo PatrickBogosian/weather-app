@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patrick's Weather Station: Free 7-Day Weather Forecast</title>
+<meta name="description" content="Check the current weather and a free 7-day forecast for any city: temperature in Fahrenheit, humidity, wind, chance of rain and snowfall charts. No sign-up.">
+<link rel="canonical" href="https://patrickbogosian.github.io/weather-app/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⛅</text></svg>">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Patrick's Weather Station">
+<meta property="og:title" content="Patrick's Weather Station: Free 7-Day Weather Forecast">
+<meta property="og:description" content="Current weather and a free 7-day forecast for any city. No sign-up.">
+<meta property="og:url" content="https://patrickbogosian.github.io/weather-app/">
+<meta property="og:image" content="https://patrickbogosian.github.io/weather-app/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Patrick's Weather Station",
+  "url": "https://patricks-weather-station.streamlit.app",
+  "description": "Current weather and a free 7-day forecast for any city.",
+  "applicationCategory": "WeatherApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires JavaScript",
+  "image": "https://patrickbogosian.github.io/weather-app/social.png",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; background: linear-gradient(180deg, #0a1a30, #17375e); color: #dcebf9;
+         font: 1.05rem/1.6 -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 960px; margin: 0 auto; padding: 4rem 1.25rem 2rem; display: grid;
+         grid-template-columns: 1fr 340px; gap: 3rem; align-items: start; }
+  h1 { color: #fff; font-size: 2.6rem; line-height: 1.15; margin: 0 0 1rem; text-wrap: balance; }
+  h2 { color: #fff; font-size: 1.25rem; margin: 2.25rem 0 .5rem; }
+  p { margin: 0 0 1rem; }
+  ul { margin: 0; padding-left: 1.2rem; }
+  li { margin-bottom: .35rem; }
+  a { color: #9fd0ff; }
+  .open { display: inline-block; margin-top: .5rem; padding: .85rem 1.6rem; border-radius: 12px;
+          background: #1f7ad1; color: #fff; font-weight: 600; text-decoration: none; }
+  .open:hover { background: #1769b5; }
+  .open:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+  img { width: 100%; height: auto; border-radius: 16px; box-shadow: 0 14px 34px rgba(0, 0, 0, .35); }
+  footer { max-width: 960px; margin: 0 auto; padding: 1rem 1.25rem 3rem; font-size: .9rem; }
+  @media (max-width: 760px) {
+    main { grid-template-columns: 1fr; padding-top: 2.5rem; gap: 2rem; }
+    h1 { font-size: 2.1rem; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <div>
+    <h1>Patrick's Weather Station</h1>
+    <p>Check the current weather and a free 7-day forecast for any city. Type a city name and see the temperature, wind, rain and snow for the week ahead.</p>
+    <a class="open" href="https://patricks-weather-station.streamlit.app">Open the weather app</a>
+
+    <h2>What it shows</h2>
+    <ul>
+      <li>Current temperature in Fahrenheit, humidity, wind speed in mph and conditions</li>
+      <li>A 7-day forecast with highs, lows and the chance of rain</li>
+      <li>Charts of temperature, rain probability and snowfall in inches</li>
+    </ul>
+
+    <h2>How to use it</h2>
+    <p>Open the app, enter a city and press Search Weather. For a common city name, add the state or country, such as "Phoenix, AZ". It works in the browser on a phone or computer, and there is nothing to install or sign up for.</p>
+    <p>If the app is asleep because nobody has used it for a while, press the button on the page to wake it up.</p>
+  </div>
+  <img src="preview.png" width="900" height="2200" alt="The app showing the current weather, 7-day forecast and charts for a city">
+</main>
+<footer>
+  Weather data by <a href="https://open-meteo.com/">Open-Meteo.com</a>.
+  <a href="https://github.com/PatrickBogosian/weather-app">See the code on GitHub</a>.
+</footer>
+</body>
+</html>
